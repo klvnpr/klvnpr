@@ -1,28 +1,27 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Kelvin%20Pilay&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Information%20Systems%20Engineering%20Student&descAlignY=58&descSize=20" alt="header"/>
+<img src="assets/banner.svg" alt="Kelvin Pilay — Information Systems Engineering Student" width="100%"/>
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3500&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Kelvin+Pilay+%F0%9F%91%8B;Information+Systems+Engineering+Student;Passionate+about+software+development;Always+learning%2C+building%2C+and+improving+%F0%9F%9A%80" alt="Typing SVG" />
-</a>
+<img src="assets/typing.svg" alt="Hi, I'm Kelvin Pilay" width="720"/>
 
 <br/>
 
-![Status](https://img.shields.io/badge/Status-Learning%20%26%20Building-2ea44f?style=for-the-badge&logo=rocket&logoColor=white)
+<img src="https://img.shields.io/badge/STATUS-LEARNING%20%26%20BUILDING-00f0ff?style=for-the-badge&labelColor=0a0b1c" alt="status"/>
+<img src="https://img.shields.io/badge/FOCUS-SOFTWARE%20%C2%B7%20AUTOMATION%20%C2%B7%20DATA-ff2bd6?style=for-the-badge&labelColor=0a0b1c" alt="focus"/>
+
+<img src="assets/divider.svg" width="100%" alt=""/>
 
 </div>
 
----
-
-## 👋 Hi there!
+<img src="assets/h-hello.svg" alt="Hi there"/>
 
 💻 **Information Systems Engineering Student** passionate about technology, software development, and problem-solving.
 
 I'm constantly learning new technologies, improving my programming skills, and exploring ways to build efficient and practical solutions through **software** and **automation**.
 
----
+<div align="center"><img src="assets/divider.svg" width="100%" alt=""/></div>
 
-## 🚀 About Me
+<img src="assets/h-about.svg" alt="About me"/>
 
 - 🎓 Information Systems Engineering student
 - 💻 Interested in software development and programming
@@ -31,79 +30,61 @@ I'm constantly learning new technologies, improving my programming skills, and e
 - 🧠 Always learning new technologies and improving my skills
 - 🎯 Focused on building projects and growing as a software developer
 
----
+<div align="center"><img src="assets/divider.svg" width="100%" alt=""/></div>
 
-## 🛠️ Areas of Interest
-
-<div align="center">
-
-| 💻 Software Development | 🧩 Programming & Algorithms | 🗄️ Database Management |
-|:---:|:---:|:---:|
-| **⚙️ Process Automation** | **📊 Data Analysis** | **🏢 Information Systems** |
-
-</div>
-
----
-
-## 🧰 Tech & Tools
+<img src="assets/h-interests.svg" alt="Areas of interest"/>
 
 <div align="center">
-
-![VBA](https://img.shields.io/badge/VBA-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-
+<img src="assets/interests.svg" width="860" alt="Software Development · Programming & Algorithms · Database Management · Process Automation · Data Analysis · Information Systems"/>
 </div>
 
----
+<div align="center"><img src="assets/divider.svg" width="100%" alt=""/></div>
 
-## 📌 My Goals
+<img src="assets/h-stack.svg" alt="Tech and tools"/>
+
+<div align="center">
+<img src="assets/stack.svg" width="860" alt="VBA, Python, Java, C++, Git, GitHub"/>
+</div>
+
+<div align="center"><img src="assets/divider.svg" width="100%" alt=""/></div>
+
+<img src="assets/h-goals.svg" alt="My goals"/>
 
 I use GitHub to **share my projects**, **document my learning journey**, **experiment with new technologies**, and **build a portfolio** that reflects my growth in the world of software development.
 
----
-
-## 🌱 Currently
+<img src="assets/h-now.svg" alt="Currently"/>
 
 - 📚 Learning and improving my programming skills
 - 🔨 Working on projects to strengthen my technical knowledge
 - 🔭 Exploring new tools and technologies
 
----
+<div align="center"><img src="assets/divider.svg" width="100%" alt=""/></div>
 
-## 📊 GitHub Stats
+<img src="assets/h-stats.svg" alt="GitHub stats"/>
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=klvnpr&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="stats" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=klvnpr&layout=compact&theme=tokyonight&hide_border=true" alt="top languages" />
+<img height="180" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=klvnpr&show_icons=true&hide_border=false&count_private=true&bg_color=0a0b1c&border_color=00f0ff&title_color=00f0ff&icon_color=ff2bd6&text_color=c9d1d9&ring_color=8b5cf6"/>
+<img height="180" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=klvnpr&layout=compact&hide_border=false&bg_color=0a0b1c&border_color=ff2bd6&title_color=ff2bd6&text_color=c9d1d9"/>
 
 <br/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=klvnpr&theme=tokyonight&hide_border=true" alt="streak" />
+<img alt="Streak" src="https://streak-stats.demolab.com/?user=klvnpr&hide_border=false&background=0a0b1c&border=8b5cf6&ring=00f0ff&fire=ff2bd6&currStreakLabel=00f0ff&sideLabels=ff2bd6&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e"/>
 
 </div>
 
----
+<div align="center"><img src="assets/divider.svg" width="100%" alt=""/></div>
 
-## 📫 Let's Connect
-
-<div align="center">
-
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pilaykelvin9@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/klvnpr)
-
-</div>
-
----
+<img src="assets/h-connect.svg" alt="Let's connect"/>
 
 <div align="center">
 
-### ⭐ Always learning, building, and improving.
+<a href="mailto:pilaykelvin9@gmail.com"><img src="assets/btn-email.svg" alt="Email" height="52"/></a>
+&nbsp;&nbsp;
+<a href="https://github.com/klvnpr"><img src="assets/btn-github.svg" alt="GitHub" height="52"/></a>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" alt="footer"/>
+<br/><br/>
+
+<img src="assets/footer.svg" width="100%" alt="Always learning, building, and improving"/>
 
 </div>
